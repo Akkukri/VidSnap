@@ -3,10 +3,6 @@
 **Aplikasi Android untuk mengunduh video dan foto** dari YouTube, Facebook, Instagram, dan TikTok.
 Tampilan dibuat dengan **Kotlin (Jetpack Compose)**, sedangkan logika download memakai **Python (yt-dlp)** lewat Chaquopy.
 
-> Proyek tugas UAS. Dibuat untuk belajar, bukan untuk dipublikasikan di toko aplikasi.
-> Versi Windows (Python + PySide6) direncanakan menyusul.
-
----
 
 ## Fitur
 
